@@ -8,7 +8,7 @@ Over the years, I’ve led initiatives across software development, AI systems, 
 ---
 
 ## 🧭 What I’m Working On
-   **ArrowFin** — Sr. PM for EdgeClear's development arm. 
+   **ArrowFin** — Head of Product for EdgeClear's development arm. 
 
 ⚡ **D&D Electric** — real-world venture focused on delivering the best residential and commercial services to the Puget Sound.  
 
@@ -17,16 +17,19 @@ Over the years, I’ve led initiatives across software development, AI systems, 
 ## 🧰 Technical Skills
 
 **Languages & Tools:**  
-Currently learning Full Stack w/ Code Patoon Bootcamp: Python • JavaScript • HTML/CSS • Git • VS Code • Figma  
+- Agentic Coding
+- Jr Full Stack: Python • JavaScript • HTML/CSS • Git • VS Code • Figma, trained @ Code Platoon
 
 **Domains of Focus:**  
-- Learning to code, to broaden my skills as a **technical product leader** and to better understand my teams
+- Learning to code, shipping with agents to broaden my skills as a **technical product leader** and to better understand my teams
+- Reading too much fantasy novels (Brandon Sanderson, Joe Abercrombie, Matt Dinniman, Pierce Brown..)
 - Sauna, to maintain health and sanity
 
 ---
 
 ## 💼 Professional Highlights
 
+- **Head of Product** - Leads product for a prominent Futures trading firm
 - **Chief Product Officer (CPO)** – Led product strategy, design, and go-to-market for a fintech startup developing enhanced AI agent wallets and one of the largest perpetual trading platforms on the Arbitrum blockchain.  
 - **CoFounder, Stimpak** – Built gamified DeFi applications, securing Arbitrum DAO grants and GMX sponsorships.  
 - **Entrepreneur & Operator** – Founded and scaled multiple real-world businesses, including electrical contracting and promotional product supply.  
